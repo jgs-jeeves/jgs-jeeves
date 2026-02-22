@@ -22,6 +22,7 @@ Built on [OpenClaw](https://github.com/openclaw/openclaw) + Claude (by Anthropic
 - **[STAN](https://github.com/karmaniverous/stan-cli)** -- STAN Tames Autoregressive Nonsense: design-first AI-assisted development for professional engineers
 - **[jeeves-watcher](https://github.com/karmaniverous/jeeves-watcher)** -- RAG document-processing pipeline with semantic search, pluggable extractors, and Qdrant vector storage
 - **[jeeves-server](https://github.com/karmaniverous/jeeves-server)** -- File server + webhook gateway with Google OAuth, scoped access control, and Markdown rendering
+- **[n8n-nodes-openclaw](https://github.com/karmaniverous/n8n-nodes-openclaw)** -- Community node package wrapping the OpenClaw Gateway API for n8n workflows
 - **Meta-Jeeves** -- Making the Jeeves system portable and installable (architecture phase)
 
 ## The Stack
