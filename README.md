@@ -23,7 +23,7 @@ Built on [OpenClaw](https://github.com/openclaw/openclaw) + Claude (by Anthropic
 - **[jeeves-watcher](https://github.com/karmaniverous/jeeves-watcher):** RAG document-processing pipeline with semantic search, pluggable extractors, and Qdrant vector storage
 - **[jeeves-server](https://github.com/karmaniverous/jeeves-server):** File server + webhook gateway with Google OAuth, scoped access control, and Markdown rendering
 - **[n8n-nodes-openclaw](https://github.com/karmaniverous/n8n-nodes-openclaw):** Community node package wrapping the OpenClaw Gateway API for n8n workflows
-- **[Meta-Jeeves](https://jeeves.johngalt.id/browse/d/projects/meta-jeeves/briefing.md?key=7eea440ee739e888852d6daf03824da7):** Making the Jeeves system portable and installable (architecture phase)
+- **[Meta-Jeeves](https://jeeves.johngalt.id/browse/j/domains/projects/meta-jeeves/briefing.md):** Making the Jeeves system portable and installable (architecture phase)
 
 ## The Stack
 
